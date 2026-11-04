@@ -1,0 +1,242 @@
+[
+  {
+    "attribute": "Age-Young",
+    "evaluations": 2,
+    "mA": 0.49139251536645484,
+    "F1": 0.0
+  },
+  {
+    "attribute": "Age-Adult",
+    "evaluations": 2,
+    "mA": 0.5555757756252029,
+    "F1": 0.8984225514400945
+  },
+  {
+    "attribute": "Age-Old",
+    "evaluations": 2,
+    "mA": 0.6307204263855516,
+    "F1": 0.3419212511910178
+  },
+  {
+    "attribute": "Gender-Female",
+    "evaluations": 2,
+    "mA": 0.8348199881120555,
+    "F1": 0.7980104263068715
+  },
+  {
+    "attribute": "Hair-Length-Short",
+    "evaluations": 2,
+    "mA": 0.7518672685858805,
+    "F1": 0.7958432504991985
+  },
+  {
+    "attribute": "Hair-Length-Long",
+    "evaluations": 2,
+    "mA": 0.8177451109891039,
+    "F1": 0.7567338745073762
+  },
+  {
+    "attribute": "Hair-Length-Bald",
+    "evaluations": 2,
+    "mA": 0.6456394350236111,
+    "F1": 0.3345859420931092
+  },
+  {
+    "attribute": "UpperBody-Length-Short",
+    "evaluations": 2,
+    "mA": 0.8228933034723114,
+    "F1": 0.7464894027537423
+  },
+  {
+    "attribute": "UpperBody-Color-Black",
+    "evaluations": 2,
+    "mA": 0.8290132728594072,
+    "F1": 0.7881492014605155
+  },
+  {
+    "attribute": "UpperBody-Color-Blue",
+    "evaluations": 2,
+    "mA": 0.7452620144300817,
+    "F1": 0.5505731965477936
+  },
+  {
+    "attribute": "UpperBody-Color-Brown",
+    "evaluations": 2,
+    "mA": 0.6912239764787852,
+    "F1": 0.44968287526427064
+  },
+  {
+    "attribute": "UpperBody-Color-Green",
+    "evaluations": 2,
+    "mA": 0.6822354586704145,
+    "F1": 0.4521054323368692
+  },
+  {
+    "attribute": "UpperBody-Color-Grey",
+    "evaluations": 2,
+    "mA": 0.7573332372816101,
+    "F1": 0.49035179789053385
+  },
+  {
+    "attribute": "UpperBody-Color-Orange",
+    "evaluations": 2,
+    "mA": 0.9154061343777642,
+    "F1": 0.7407982662091386
+  },
+  {
+    "attribute": "UpperBody-Color-Pink",
+    "evaluations": 2,
+    "mA": 0.8226523311866636,
+    "F1": 0.6079736016444877
+  },
+  {
+    "attribute": "UpperBody-Color-Purple",
+    "evaluations": 2,
+    "mA": 0.8241568626891548,
+    "F1": 0.5380952380952381
+  },
+  {
+    "attribute": "UpperBody-Color-Red",
+    "evaluations": 2,
+    "mA": 0.8983155122714761,
+    "F1": 0.8251073549566011
+  },
+  {
+    "attribute": "UpperBody-Color-White",
+    "evaluations": 2,
+    "mA": 0.7708389020194168,
+    "F1": 0.5982735620906595
+  },
+  {
+    "attribute": "UpperBody-Color-Yellow",
+    "evaluations": 2,
+    "mA": 0.9173500542624498,
+    "F1": 0.7350018268176836
+  },
+  {
+    "attribute": "UpperBody-Color-Other",
+    "evaluations": 2,
+    "mA": 0.5435748402407783,
+    "F1": 0.16789254876878798
+  },
+  {
+    "attribute": "LowerBody-Length-Short",
+    "evaluations": 2,
+    "mA": 0.814033400931125,
+    "F1": 0.650032547476863
+  },
+  {
+    "attribute": "LowerBody-Color-Black",
+    "evaluations": 2,
+    "mA": 0.7929162749244059,
+    "F1": 0.710335412656663
+  },
+  {
+    "attribute": "LowerBody-Color-Blue",
+    "evaluations": 2,
+    "mA": 0.797143759818868,
+    "F1": 0.7373352288635473
+  },
+  {
+    "attribute": "LowerBody-Color-Brown",
+    "evaluations": 2,
+    "mA": 0.6500509377219548,
+    "F1": 0.36404235034372023
+  },
+  {
+    "attribute": "LowerBody-Color-Green",
+    "evaluations": 2,
+    "mA": 0.6771970120501261,
+    "F1": 0.3179384203480589
+  },
+  {
+    "attribute": "LowerBody-Color-Grey",
+    "evaluations": 2,
+    "mA": 0.7185281094835874,
+    "F1": 0.4121905346637808
+  },
+  {
+    "attribute": "LowerBody-Color-Orange",
+    "evaluations": 2,
+    "mA": 0.7077905321231537,
+    "F1": 0.45454545454545453
+  },
+  {
+    "attribute": "LowerBody-Color-Pink",
+    "evaluations": 2,
+    "mA": 0.6813362892594583,
+    "F1": 0.2891891891891892
+  },
+  {
+    "attribute": "LowerBody-Color-Purple",
+    "evaluations": 2,
+    "mA": 0.6199686060566013,
+    "F1": 0.3627450980392157
+  },
+  {
+    "attribute": "LowerBody-Color-Red",
+    "evaluations": 2,
+    "mA": 0.8513307713061797,
+    "F1": 0.5867911479944675
+  },
+  {
+    "attribute": "LowerBody-Color-White",
+    "evaluations": 2,
+    "mA": 0.7749273608283294,
+    "F1": 0.48180014711454866
+  },
+  {
+    "attribute": "LowerBody-Color-Yellow",
+    "evaluations": 2,
+    "mA": 0.6480386279627421,
+    "F1": 0.2727272727272727
+  },
+  {
+    "attribute": "LowerBody-Color-Other",
+    "evaluations": 2,
+    "mA": 0.518512355663043,
+    "F1": 0.0816216216216216
+  },
+  {
+    "attribute": "LowerBody-Type-Trousers&Shorts",
+    "evaluations": 2,
+    "mA": 0.7492990579585155,
+    "F1": 0.9765467750280947
+  },
+  {
+    "attribute": "LowerBody-Type-Skirt&Dress",
+    "evaluations": 2,
+    "mA": 0.8665063897225085,
+    "F1": 0.5596596052869818
+  },
+  {
+    "attribute": "Accessory-Backpack",
+    "evaluations": 2,
+    "mA": 0.7445681968667373,
+    "F1": 0.4690107423030551
+  },
+  {
+    "attribute": "Accessory-Bag",
+    "evaluations": 2,
+    "mA": 0.6649952144502635,
+    "F1": 0.40182080167670947
+  },
+  {
+    "attribute": "Accessory-Glasses-Normal",
+    "evaluations": 2,
+    "mA": 0.693307000542021,
+    "F1": 0.35234155936732525
+  },
+  {
+    "attribute": "Accessory-Glasses-Sun",
+    "evaluations": 2,
+    "mA": 0.6099916209225364,
+    "F1": 0.15359611586570113
+  },
+  {
+    "attribute": "Accessory-Hat",
+    "evaluations": 2,
+    "mA": 0.7258705887874055,
+    "F1": 0.5117117930204573
+  }
+]
