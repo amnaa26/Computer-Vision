@@ -1,0 +1,15 @@
+{
+  "mA": 0.773601,
+  "mA_std": 0.058954,
+  "Label_F1": 0.569544,
+  "Label_F1_std": 0.111523,
+  "Instance_Acc": 0.651085,
+  "Instance_Acc_std": 0.076379,
+  "Instance_Prec": 0.730149,
+  "Instance_Prec_std": 0.056712,
+  "Instance_Rec": 0.827956,
+  "Instance_Rec_std": 0.058465,
+  "Instance_F1": 0.768818,
+  "Instance_F1_std": 0.057135,
+  "Challenge_Avg": 0.771202
+}

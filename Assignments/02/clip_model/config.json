@@ -1,0 +1,1 @@
+{"models": [{"arch": "clip_vit_b16", "weights": "w0.pt", "norm": "clip"}], "threshold": 0.45}
