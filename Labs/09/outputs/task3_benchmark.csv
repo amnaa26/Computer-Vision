@@ -1,0 +1,5 @@
+model,size (MB),mean inference (ms),std (ms),FPS,detections
+YOLOv3,207.9,1631.7,122.4,0.6,357
+SSD-MobileNet,29.3,38.5,4.8,25.9,426
+RetinaNet-R101,228.4,1331.3,129.8,0.8,410
+YOLOv8n,6.5,73.8,6.4,13.6,348
